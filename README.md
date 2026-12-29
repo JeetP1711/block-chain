@@ -1,32 +1,40 @@
-# React + TypeScript + Vite
+# Blockchain Learning App (first version)
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+An early prototype of an exam-prep app for blockchain. Its highlight is a small chain simulation: add blocks, tamper with one, and watch the links break.
 
-Currently, two official plugins are available:
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=white)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+> A fuller version with a larger syllabus and question bank is in [blockchain](https://github.com/JeetP1711/blockchain).
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Chain simulation**: add transactions as blocks, then tamper with a block to see the effect
+- **Architecture comparison**: centralized, distributed and decentralized networks side by side
+- **Topic pages** for the evolution of transactions, blockchain architecture, Merkle trees and cryptographic hash functions
+- **Flashcards, quiz and revision** screens
 
-## Expanding the Oxlint configuration
+## Status
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
+Prototype. The simulation uses a simplified hash for illustration, not SHA-256. The exam screen, exam countdown and starting progress values are design placeholders.
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+## Getting started
+
+```bash
+git clone https://github.com/JeetP1711/block-chain.git
+cd block-chain
+npm install
+npm run dev
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+Build with `npm run build`, and lint with `npm run lint`.
+
+## Tech stack
+
+React 19, TypeScript, Vite, Tailwind CSS, Framer Motion, Recharts, React Router.
+
+---
+
+Built by [Jeet Patel](https://github.com/JeetP1711)
